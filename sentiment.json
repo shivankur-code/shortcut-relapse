@@ -1,0 +1,41 @@
+{
+  "amazon_cells": {
+    "disagreement": 44,
+    "histogram": 44,
+    "scores": [
+      1848,
+      1837,
+      1844,
+      1844
+    ],
+    "winner": 0,
+    "queries": 31,
+    "tolerance": 0
+  },
+  "imdb": {
+    "disagreement": 60,
+    "histogram": 60,
+    "scores": [
+      1865,
+      1863,
+      1864,
+      1866
+    ],
+    "winner": 3,
+    "queries": 57,
+    "tolerance": 0
+  },
+  "yelp": {
+    "disagreement": 63,
+    "histogram": 63,
+    "scores": [
+      1838,
+      1828,
+      1838,
+      1836
+    ],
+    "winner": 0,
+    "queries": 50,
+    "tolerance": 0
+  }
+}
